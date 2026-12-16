@@ -1,0 +1,6 @@
+# The current code is not compatible with NumPy 2 (uses np.math and int() on 1-element arrays).
+numpy<2
+scipy
+pandas
+matplotlib
+pytest
