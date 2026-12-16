@@ -53,3 +53,16 @@ To check which OpenCL devices are available:
 ```bash
 python src/volterra_calc/gpu/opencl_util.py
 ```
+
+## Tests
+
+Automated tests use pytest and run without a GPU:
+
+```bash
+pip install -r requirements-test.txt
+pytest
+```
+
+They also run on every push and pull request via GitHub Actions (Actions tab, workflow "Tests").
+GPU operations and the GUI are tested manually with [`docs/MANUAL_TEST_CHECKLIST.md`](docs/MANUAL_TEST_CHECKLIST.md).
+What is tested and where the results are: [`docs/TESTING.md`](docs/TESTING.md).
